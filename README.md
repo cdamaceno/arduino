@@ -16,4 +16,4 @@ O objetivo é criar uma instalação robusta e pronta para uso em ambientes com 
 Para fazer a instalação completa, copie a linha de comando abaixo, cole no seu terminal e pressione Enter. O processo pedirá sua senha de administrador para continuar.
 
 ```bash
-wget [https://raw.githubusercontent.com/cdamaceno/arduino/main/arduino.sh](https://raw.githubusercontent.com/cdamaceno/arduino/main/arduino.sh) && chmod +x arduino.sh && sudo ./arduino.sh
+wget https://raw.githubusercontent.com/cdamaceno/arduino/main/arduino.sh && chmod +x arduino.sh && sudo ./arduino.sh
